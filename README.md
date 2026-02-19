@@ -1,5 +1,6 @@
 # kiadtikhun khwanchum #
 ##### Git และ Github แตกต่างกันอย่างไร
+
 * Git: เป็น Version Control System (VCS) ที่ติดตั้งลงในเครื่องคอมพิวเตอร์ของคุณเอง
 
 * GitHub: เป็น เว็บเซอร์วิส (Cloud-based platform) ที่ใช้งานผ่านอินเทอร์เน็ตเพื่อเก็บข้อมูลที่จัดการโดย Git
